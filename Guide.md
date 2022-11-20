@@ -6,10 +6,6 @@ The `combat-time` value is a number that represents the number of ticks that a p
 
 > Remember: 20 ticks = 1 second
 
-# [Update Interval](https://github.com/Echological/Combat-Log/blob/main/src/main/resources/config.yml#L4)
-
-The `update-interval` value is a number that represents the number of ticks between update cycles, aka how often to send the status message (action bar)
-
 # [Combat](https://github.com/Echological/Combat-Log/blob/main/src/main/resources/config.yml#L7)
 
 The `Combat` section is a section that contains everything that happens during combat
